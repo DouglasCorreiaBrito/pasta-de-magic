@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="css/binder.css?v=3">
+  <link rel="stylesheet" href="css/binder.css?v=4">
 </head>
 <body>
   <div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -37,6 +37,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6 8v5l-4 2v-7z"/></svg>
       <span class="filter-badge" id="filterBadge" hidden></span>
     </button>
+    <button class="control control-cart" id="cartToggle" type="button" popovertarget="cart" aria-label="Carrinho">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.6l2.1 10.2a1 1 0 001 .8h8.6a1 1 0 001-.8L20 8H6.2"/><circle cx="9.5" cy="19" r="1.2"/><circle cx="17" cy="19" r="1.2"/></svg>
+      <span class="filter-badge" id="cartBadge" hidden></span>
+    </button>
     <button class="control control-sound" id="sound" type="button" aria-pressed="true" aria-label="Som da folha">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M4 10v4h4l5 4V6L8 10z"/>
@@ -61,6 +65,22 @@
     </div>
   </section>
 
+  <section class="filters cart-panel" id="cart" popover aria-label="Carrinho">
+    <h2 class="cart-title">Carrinho</h2>
+    <p class="cart-empty" id="cartEmpty">Nenhuma carta selecionada. Abra uma carta e toque em "Adicionar ao carrinho".</p>
+    <ul class="cart-list" id="cartList"></ul>
+    <div class="cart-footer" id="cartFooter" hidden>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal"></strong></div>
+      <div class="cart-buttons">
+        <button class="ghost-button" id="cartCopy" type="button">Copiar lista</button>
+        <button class="ghost-button" id="cartClear" type="button">Limpar</button>
+      </div>
+      <textarea class="cart-text" id="cartText" readonly rows="5" aria-label="Lista do carrinho" hidden></textarea>
+      <p class="cart-message" id="cartMessage" aria-live="polite"></p>
+    </div>
+    <button class="ghost-button cart-close" type="button" popovertarget="cart" popovertargetaction="hide">Continuar vendo a pasta</button>
+  </section>
+
   <dialog class="zoom" id="zoom" aria-labelledby="zoomName">
     <div class="zoom-layout">
       <div class="zoom-stage">
@@ -74,6 +94,14 @@
         <p class="zoom-original" id="zoomOriginal"></p>
         <dl class="zoom-facts" id="zoomFacts"></dl>
         <div class="zoom-actions">
+          <div class="zoom-cart" id="zoomCart" hidden>
+            <button class="cart-add" id="zoomAdd" type="button"></button>
+            <div class="stepper" id="zoomStepper" hidden>
+              <button type="button" id="zoomMinus" aria-label="Tirar uma unidade">−</button>
+              <span id="zoomQty" aria-live="polite"></span>
+              <button type="button" id="zoomPlus" aria-label="Pôr mais uma unidade">+</button>
+            </div>
+          </div>
           <a class="price-link" id="priceLink" target="_blank" rel="noopener">Ver preço na Liga Magic</a>
           <button class="ghost-button" id="zoomFlip" type="button">Virar carta</button>
           <button class="ghost-button" id="zoomClose" type="button">Fechar</button>
@@ -82,6 +110,6 @@
     </div>
   </dialog>
 
-  <script src="js/binder.js?v=3" type="module"></script>
+  <script src="js/binder.js?v=4" type="module"></script>
 </body>
 </html>

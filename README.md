@@ -57,6 +57,12 @@ O arquivo é indexado por `edição/número` (com `/foil` no fim para as foils):
 
 Os preços são uma foto do dia: renovar significa consultar a Liga de novo e regravar o arquivo. Isso só funciona pelo navegador de quem está logado, porque a Liga bloqueia consultas por script.
 
+## Carrinho
+
+Quem visita pode somar o que quer levar. Ao ampliar uma carta (que tenha preço em `data/prices.json`) aparece o botão "Adicionar ao carrinho"; cartas com mais de uma unidade permitem escolher a quantidade, até o que existe na coleção. O ícone de carrinho na barra mostra quantas unidades foram escolhidas e abre a lista com o total. As cartas escolhidas ficam marcadas na pasta com um anel e um ✓.
+
+Não há pagamento nem envio de pedido: o total é só uma conta. "Copiar lista" coloca na área de transferência o texto com as cartas, as quantidades e o total, para combinar a compra com quem vende. A escolha fica guardada no navegador de cada pessoa (`localStorage`, chave `pasta:carrinho`) e nada vai para nenhum servidor.
+
 ## Aviso legal
 
 Conteúdo de fã não oficial, permitido pela Política de Conteúdo de Fãs. Não é aprovado nem endossado pela Wizards. Partes dos materiais usados são propriedade da Wizards of the Coast. ©Wizards of the Coast LLC.

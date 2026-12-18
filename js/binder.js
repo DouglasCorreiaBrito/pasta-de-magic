@@ -45,9 +45,11 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let allCards = [];
 let cards = []; // as cartas que passam nos filtros, na ordem da pasta
 let prices = {}; // data/prices.json: preço de venda de cada carta (opcional)
+const cart = new Map(); // chave da carta (edição/número) -> unidades no carrinho
 
 const money = (value) => value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-const priceOf = (card) => prices.itens?.[`${card.set}/${card.collector_number}${card.foil ? '/foil' : ''}`] ?? null;
+const cardKey = (card) => `${card.set}/${card.collector_number}${card.foil ? '/foil' : ''}`;
+const priceOf = (card) => prices.itens?.[cardKey(card)] ?? null;
 let pageCount = 0;
 let leafCount = 0; // a capa é a folha 0
 
@@ -80,6 +82,7 @@ function createPocket(card) {
   pocket.className = 'pocket';
   pocket.dataset.index = cards.indexOf(card);
   pocket.setAttribute('aria-label', `Ampliar ${displayName(card)}`);
+  pocket.classList.toggle('in-cart', cart.has(cardKey(card)));
 
   const frame = document.createElement('span');
   frame.className = 'card';
@@ -445,6 +448,7 @@ const zoomInfo = $('zoomInfo');
 const zoomFlip = $('zoomFlip');
 let zoomSource = null;
 let zoomClosing = false;
+let zoomedCard = null;
 
 function displayName(card) {
   return card.printed_name ?? card.name.split(' // ')[0];
@@ -497,6 +501,9 @@ function openZoom(card, source) {
   zoomCard.classList.toggle('is-foil', card.foil);
   zoomCard.classList.toggle('is-double', double);
   zoomFlip.hidden = !double;
+
+  zoomedCard = card;
+  updateZoomCart();
 
   zoomSource = source;
   zoom.showModal();
@@ -619,6 +626,190 @@ zoomFlip.addEventListener('click', () => zoomCard.classList.toggle('flipped'));
 
 mobile.addEventListener('change', render);
 
+// Carrinho: quem visita soma o que quer levar. Não há pagamento: o total é só uma conta,
+// e a lista pode ser copiada para combinar a compra com quem vende.
+
+const CART_KEY = 'pasta:carrinho';
+const cartPanel = $('cart');
+const cartBadge = $('cartBadge');
+const cartList = $('cartList');
+const cartText = $('cartText');
+const cartMessage = $('cartMessage');
+const zoomCartBox = $('zoomCart');
+const zoomAdd = $('zoomAdd');
+const zoomStepper = $('zoomStepper');
+
+const cardByKey = (key) => allCards.find((card) => cardKey(card) === key);
+const cents = (card) => Math.round(priceOf(card).venda * 100);
+
+function loadCart() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(CART_KEY) ?? '{}');
+    for (const [key, qty] of Object.entries(saved)) {
+      const card = cardByKey(key);
+      if (card && priceOf(card) && Number.isInteger(qty) && qty > 0) cart.set(key, Math.min(qty, card.qty));
+    }
+  } catch {
+    // Sem armazenamento o carrinho vale só para esta visita.
+  }
+}
+
+function saveCart() {
+  try {
+    localStorage.setItem(CART_KEY, JSON.stringify(Object.fromEntries(cart)));
+  } catch {
+    // Idem: continua funcionando, só não lembra na próxima visita.
+  }
+}
+
+function setQty(card, qty) {
+  const next = Math.max(0, Math.min(qty, card.qty));
+  if (next === 0) cart.delete(cardKey(card));
+  else cart.set(cardKey(card), next);
+  saveCart();
+  renderCart();
+}
+
+function cartEntries() {
+  return [...cart].map(([key, qty]) => ({ card: cardByKey(key), qty })).filter((entry) => entry.card);
+}
+
+function cartTotalCents() {
+  return cartEntries().reduce((sum, { card, qty }) => sum + cents(card) * qty, 0);
+}
+
+function stepper(card, qty) {
+  const box = document.createElement('div');
+  box.className = 'stepper';
+
+  const minus = document.createElement('button');
+  minus.type = 'button';
+  minus.textContent = '−';
+  minus.setAttribute('aria-label', `Tirar uma unidade de ${displayName(card)}`);
+  minus.addEventListener('click', () => setQty(card, qty - 1));
+
+  const value = document.createElement('span');
+  value.textContent = qty;
+
+  const plus = document.createElement('button');
+  plus.type = 'button';
+  plus.textContent = '+';
+  plus.disabled = qty >= card.qty;
+  plus.setAttribute('aria-label', `Pôr mais uma unidade de ${displayName(card)}`);
+  plus.addEventListener('click', () => setQty(card, qty + 1));
+
+  box.append(minus, value, plus);
+  return box;
+}
+
+function cartRow({ card, qty }) {
+  const row = document.createElement('li');
+  row.className = 'cart-item';
+
+  const thumb = document.createElement('img');
+  thumb.className = 'cart-thumb';
+  thumb.src = card.images[0];
+  thumb.alt = '';
+
+  const text = document.createElement('div');
+  text.className = 'cart-info';
+  const name = document.createElement('strong');
+  name.textContent = displayName(card);
+  if (card.foil) {
+    const foil = document.createElement('span');
+    foil.className = 'cart-foil';
+    foil.textContent = 'foil';
+    name.append(' ', foil);
+  }
+  const sub = document.createElement('small');
+  sub.textContent = `${card.set_name} · ${money(priceOf(card).venda)} cada`;
+  text.append(name, sub);
+
+  const side = document.createElement('div');
+  side.className = 'cart-side';
+  const line = document.createElement('strong');
+  line.className = 'cart-line';
+  line.textContent = money((cents(card) * qty) / 100);
+  side.append(line, stepper(card, qty));
+
+  row.append(thumb, text, side);
+  return row;
+}
+
+function renderCart() {
+  const entries = cartEntries();
+  const units = entries.reduce((sum, { qty }) => sum + qty, 0);
+
+  cartBadge.hidden = units === 0;
+  cartBadge.textContent = units;
+  $('cartToggle').setAttribute('aria-label', units ? `Carrinho, ${units} ${units === 1 ? 'carta' : 'cartas'}` : 'Carrinho');
+
+  cartList.replaceChildren(...entries.map(cartRow));
+  $('cartEmpty').hidden = entries.length > 0;
+  $('cartFooter').hidden = entries.length === 0;
+  $('cartTotal').textContent = money(cartTotalCents() / 100);
+  if (entries.length === 0) {
+    cartText.hidden = true;
+    cartMessage.textContent = '';
+  }
+
+  book.querySelectorAll('button.pocket').forEach((pocket) => {
+    pocket.classList.toggle('in-cart', cart.has(cardKey(cards[Number(pocket.dataset.index)])));
+  });
+  updateZoomCart();
+}
+
+function updateZoomCart() {
+  const card = zoomedCard;
+  const price = card && priceOf(card);
+  zoomCartBox.hidden = !price;
+  if (!price) return;
+
+  const qty = cart.get(cardKey(card)) ?? 0;
+  zoomAdd.hidden = qty > 0;
+  zoomStepper.hidden = qty === 0;
+  zoomAdd.textContent = `Adicionar ao carrinho · ${money(price.venda)}`;
+  $('zoomQty').textContent = card.qty > 1 ? `${qty} de ${card.qty}` : '1 no carrinho';
+  $('zoomPlus').disabled = qty >= card.qty;
+  $('zoomMinus').setAttribute('aria-label', qty === 1 ? 'Tirar do carrinho' : 'Tirar uma unidade');
+}
+
+function cartAsText() {
+  const lines = cartEntries().map(({ card, qty }) => {
+    const detail = `${card.set_name} ${card.set.toUpperCase()} ${card.collector_number}${card.foil ? ', foil' : ''}`;
+    return `${qty}x ${displayName(card)} (${detail}) - ${money((cents(card) * qty) / 100)}`;
+  });
+  return `${lines.join('\n')}\nTotal: ${money(cartTotalCents() / 100)}`;
+}
+
+async function copyCart() {
+  const text = cartAsText();
+  try {
+    await navigator.clipboard.writeText(text);
+    cartText.hidden = true;
+    cartMessage.textContent = 'Lista copiada.';
+  } catch {
+    // Alguns navegadores recusam a cópia: mostra o texto já selecionado.
+    cartText.value = text;
+    cartText.hidden = false;
+    cartText.select();
+    cartMessage.textContent = 'Não consegui copiar sozinho. Copie o texto acima.';
+  }
+}
+
+zoomAdd.addEventListener('click', () => setQty(zoomedCard, 1));
+$('zoomPlus').addEventListener('click', () => setQty(zoomedCard, (cart.get(cardKey(zoomedCard)) ?? 0) + 1));
+$('zoomMinus').addEventListener('click', () => setQty(zoomedCard, (cart.get(cardKey(zoomedCard)) ?? 0) - 1));
+$('cartCopy').addEventListener('click', copyCart);
+$('cartClear').addEventListener('click', () => {
+  cart.clear();
+  saveCart();
+  renderCart();
+});
+cartPanel.addEventListener('beforetoggle', (event) => {
+  if (event.newState === 'closed') filtersClosedAt = performance.now();
+});
+
 // Início
 
 function collectionSummary() {
@@ -653,9 +844,11 @@ async function start() {
     // Sem preços a pasta funciona do mesmo jeito, só sem as tags.
   }
 
+  loadCart();
   buildFilters();
   rebuildBook(0);
   updateFilterSummary();
+  renderCart();
 }
 
 start();
