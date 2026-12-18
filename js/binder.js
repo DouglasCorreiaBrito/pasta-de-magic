@@ -44,6 +44,10 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 let allCards = [];
 let cards = []; // as cartas que passam nos filtros, na ordem da pasta
+let prices = {}; // data/prices.json: preço de venda de cada carta (opcional)
+
+const money = (value) => value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const priceOf = (card) => prices.itens?.[`${card.set}/${card.collector_number}${card.foil ? '/foil' : ''}`] ?? null;
 let pageCount = 0;
 let leafCount = 0; // a capa é a folha 0
 
@@ -100,6 +104,14 @@ function createPocket(card) {
     qty.className = 'qty';
     qty.textContent = `×${card.qty}`;
     pocket.append(qty);
+  }
+
+  const price = priceOf(card);
+  if (price) {
+    const tag = document.createElement('span');
+    tag.className = 'price-tag';
+    tag.textContent = money(price.venda);
+    pocket.append(tag);
   }
   return pocket;
 }
@@ -465,6 +477,12 @@ function openZoom(card, source) {
     ['Acabamento', card.foil ? 'Foil' : 'Normal'],
     ['Quantidade', card.qty],
   ];
+  const price = priceOf(card);
+  if (price) {
+    const day = prices.atualizado.split('-').reverse().join('/');
+    facts.push(['À venda por', money(price.venda)]);
+    facts.push([`Menor na Liga em ${day}`, money(price.liga)]);
+  }
   $('zoomFacts').replaceChildren(...facts.flatMap(([label, value]) => {
     const term = document.createElement('dt');
     const detail = document.createElement('dd');
@@ -626,6 +644,13 @@ async function start() {
     message.hidden = false;
     book.hidden = true;
     return;
+  }
+
+  try {
+    const response = await fetch('data/prices.json');
+    if (response.ok) prices = await response.json();
+  } catch {
+    // Sem preços a pasta funciona do mesmo jeito, só sem as tags.
   }
 
   buildFilters();

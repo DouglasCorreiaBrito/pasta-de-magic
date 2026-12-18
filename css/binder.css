@@ -425,6 +425,24 @@ button.pocket:focus-visible .card { transform: translateY(-3.5%); }
   color: var(--accent);
 }
 
+/* Tag com o preço de venda, no canto oposto ao da quantidade */
+.price-tag {
+  position: absolute;
+  left: 4%;
+  bottom: 3%;
+  z-index: 4;
+  padding: .12em .55em;
+  border-radius: 99px;
+  background: var(--accent);
+  box-shadow: 0 1px 4px var(--soft-shadow);
+  font-size: max(10px, calc(var(--ph) * .016));
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+  white-space: nowrap;
+  color: #fff;
+}
+
 /* Foil */
 
 .card:not(.is-loaded) .foil-layer { opacity: 0; }

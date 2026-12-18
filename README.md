@@ -44,7 +44,18 @@ A Scryfall tem imagens reais para as edições recentes, mas algumas impressões
 
 ## Preço
 
-O botão "Ver preço" abre a página da carta na Liga Magic. O link usa o nome em inglês e, em cartas de 2 faces, só o nome da frente. O preço não aparece no próprio site porque a Liga Magic não tem API pública.
+O botão "Ver preço" abre a página da carta na Liga Magic. O link usa o nome em inglês e, em cartas de 2 faces, só o nome da frente. A Liga Magic não tem API pública, então o preço de venda fica num arquivo à parte, `data/prices.json`.
+
+Cada bolso mostra uma tag com o preço de venda, que é **10% abaixo do menor preço da Liga** para aquela impressão (mesma edição, número e acabamento, normal ou foil). Ao ampliar a carta aparecem o preço de venda e o menor da Liga, com a data da consulta. Uma carta que não está em `prices.json` aparece sem tag.
+
+O arquivo é indexado por `edição/número` (com `/foil` no fim para as foils):
+
+```json
+{ "atualizado": "2026-12-18", "desconto": 0.1,
+  "itens": { "cmm/632/foil": { "liga": 22.95, "venda": 20.66 } } }
+```
+
+Os preços são uma foto do dia: renovar significa consultar a Liga de novo e regravar o arquivo. Isso só funciona pelo navegador de quem está logado, porque a Liga bloqueia consultas por script.
 
 ## Aviso legal
 
