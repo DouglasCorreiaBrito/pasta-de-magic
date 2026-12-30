@@ -784,6 +784,7 @@ button.pocket:focus-visible .card { transform: translateY(-3.5%); }
 /* Carrinho */
 
 .control-cart { position: relative; margin-left: 8px; }
+.control-cart[hidden] { display: none; }
 
 /* A carta escolhida ganha um anel e uma marca no canto, sem esconder o preço nem a quantidade. */
 .pocket.in-cart .card { box-shadow: 0 0 0 3px var(--accent); }

@@ -44,6 +44,10 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 let allCards = [];
 let cards = []; // as cartas que passam nos filtros, na ordem da pasta
+// Chave para mostrar as etiquetas de preço e o carrinho. Desligada por enquanto: o código
+// continua aqui e os dados em data/prices.json também. Para voltar, troque por true.
+const SHOW_SALES = false;
+
 let prices = {}; // data/prices.json: preço de venda de cada carta (opcional)
 const cart = new Map(); // chave da carta (edição/número) -> unidades no carrinho
 
@@ -837,11 +841,15 @@ async function start() {
     return;
   }
 
-  try {
-    const response = await fetch('data/prices.json');
-    if (response.ok) prices = await response.json();
-  } catch {
-    // Sem preços a pasta funciona do mesmo jeito, só sem as tags.
+  // Sem preços carregados não há etiqueta, nem "À venda por", nem botão de carrinho no zoom.
+  $('cartToggle').hidden = !SHOW_SALES;
+  if (SHOW_SALES) {
+    try {
+      const response = await fetch('data/prices.json');
+      if (response.ok) prices = await response.json();
+    } catch {
+      // Sem preços a pasta funciona do mesmo jeito, só sem as tags.
+    }
   }
 
   loadCart();
