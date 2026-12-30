@@ -1,103 +1,471 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-30",
   "desconto": 0.1,
   "fonte": "Menor preço do marketplace da Liga Magic, na mesma edição, número e acabamento",
   "itens": {
-    "cmm/632/foil": {
-      "liga": 22.95,
-      "venda": 20.66
+    "mid/71/foil": {
+      "liga": 39.19,
+      "venda": 35.27
     },
-    "fra/46": {
-      "liga": 0.09,
-      "venda": 0.08
+    "soa/154/foil": {
+      "liga": 194.73,
+      "venda": 175.26
     },
-    "sld/1464": {
-      "liga": 54.99,
-      "venda": 49.49
+    "sta/85/foil": {
+      "liga": 349.9,
+      "venda": 314.91
     },
-    "mh1/51": {
+    "sta/83/foil": {
+      "liga": 7.12,
+      "venda": 6.41
+    },
+    "sta/77": {
+      "liga": 11.99,
+      "venda": 10.79
+    },
+    "sta/86": {
+      "liga": 2.99,
+      "venda": 2.69
+    },
+    "akh/71": {
+      "liga": 0.24,
+      "venda": 0.22
+    },
+    "fra/226": {
+      "liga": 0.24,
+      "venda": 0.22
+    },
+    "tsr/98": {
+      "liga": 8.33,
+      "venda": 7.5
+    },
+    "mor/42": {
+      "liga": 1.49,
+      "venda": 1.34
+    },
+    "c18/95": {
+      "liga": 11.99,
+      "venda": 10.79
+    },
+    "neo/336": {
       "liga": 2.5,
       "venda": 2.25
     },
-    "eoc/99": {
-      "liga": 0.33,
-      "venda": 0.3
+    "ltc/189": {
+      "liga": 3.3,
+      "venda": 2.97
     },
-    "eoc/97": {
-      "liga": 0.09,
-      "venda": 0.08
+    "bok/43": {
+      "liga": 2.97,
+      "venda": 2.67
     },
-    "eoc/127": {
-      "liga": 0.08,
-      "venda": 0.07
+    "neo/334": {
+      "liga": 1.99,
+      "venda": 1.79
     },
-    "eoc/119": {
-      "liga": 0.2,
-      "venda": 0.18
+    "m20/59": {
+      "liga": 1.99,
+      "venda": 1.79
     },
-    "fin/143": {
+    "dom/55": {
+      "liga": 7,
+      "venda": 6.3
+    },
+    "fra/221": {
       "liga": 0.14,
       "venda": 0.13
     },
-    "eoc/121": {
-      "liga": 0.49,
-      "venda": 0.44
+    "clb/723": {
+      "liga": 11,
+      "venda": 9.9
     },
-    "eoc/164": {
-      "liga": 9.88,
-      "venda": 8.89
+    "neo/86": {
+      "liga": 13.21,
+      "venda": 11.89
     },
-    "afr/233": {
-      "liga": 18.14,
-      "venda": 16.33
+    "mh1/58": {
+      "liga": 9.89,
+      "venda": 8.9
     },
-    "eoc/165": {
-      "liga": 8.5,
-      "venda": 7.65
+    "frf/55": {
+      "liga": 22.9,
+      "venda": 20.61
     },
-    "eoc/173": {
-      "liga": 0.49,
-      "venda": 0.44
+    "mom/52": {
+      "liga": 0.22,
+      "venda": 0.2
     },
-    "eoc/53": {
-      "liga": 3.19,
-      "venda": 2.87
+    "dsc/115": {
+      "liga": 0.8,
+      "venda": 0.72
     },
-    "eoc/21": {
-      "liga": 1.63,
-      "venda": 1.47
+    "tdc/149": {
+      "liga": 1.4,
+      "venda": 1.26
     },
-    "eoc/178": {
-      "liga": 0.65,
-      "venda": 0.59
+    "otj/61": {
+      "liga": 0.18,
+      "venda": 0.16
     },
-    "eoc/152": {
-      "liga": 0.98,
-      "venda": 0.88
+    "ncc/383": {
+      "liga": 79.9,
+      "venda": 71.91
     },
-    "eoc/107": {
-      "liga": 6.55,
-      "venda": 5.9
+    "trc/507": {
+      "liga": 5.25,
+      "venda": 4.73
     },
-    "ltr/220": {
-      "liga": 2.24,
-      "venda": 2.02
+    "dmr/233": {
+      "liga": 1.34,
+      "venda": 1.21
     },
-    "eoc/185": {
-      "liga": 9.95,
-      "venda": 8.96
-    },
-    "eoc/112": {
-      "liga": 1.63,
-      "venda": 1.47
-    },
-    "eoc/88": {
-      "liga": 2.9,
-      "venda": 2.61
-    },
-    "fin/147": {
+    "woe/246": {
       "liga": 0.43,
       "venda": 0.39
+    },
+    "cmr/699": {
+      "liga": 330,
+      "venda": 297
+    },
+    "m12/217": {
+      "liga": 1.75,
+      "venda": 1.58
+    },
+    "wot/43": {
+      "liga": 14.16,
+      "venda": 12.74
+    },
+    "moc/285": {
+      "liga": 23,
+      "venda": 20.7
+    },
+    "eoe/169": {
+      "liga": 4.22,
+      "venda": 3.8
+    },
+    "cmd/77": {
+      "liga": 6.56,
+      "venda": 5.9
+    },
+    "mbs/39": {
+      "liga": 3.98,
+      "venda": 3.58
+    },
+    "inr/110": {
+      "liga": 0.27,
+      "venda": 0.24
+    },
+    "pip/185/foil": {
+      "liga": 5.5,
+      "venda": 4.95
+    },
+    "dka/69": {
+      "liga": 5.75,
+      "venda": 5.18
+    },
+    "c16/13": {
+      "liga": 1.99,
+      "venda": 1.79
+    },
+    "dbl/108": {
+      "liga": 27.5,
+      "venda": 24.75
+    },
+    "mom/94/foil": {
+      "liga": 33.33,
+      "venda": 30
+    },
+    "eoc/84": {
+      "liga": 1.94,
+      "venda": 1.75
+    },
+    "fdn/173": {
+      "liga": 3.23,
+      "venda": 2.91
+    },
+    "tmt/79": {
+      "liga": 0.25,
+      "venda": 0.23
+    },
+    "acr/163/foil": {
+      "liga": 34.9,
+      "venda": 31.41
+    },
+    "inr/310": {
+      "liga": 24.5,
+      "venda": 22.05
+    },
+    "cmr/141": {
+      "liga": 127.5,
+      "venda": 114.75
+    },
+    "tmt/233": {
+      "liga": 18.5,
+      "venda": 16.65
+    },
+    "mic/119": {
+      "liga": 7.1,
+      "venda": 6.39
+    },
+    "pca/36": {
+      "liga": 4.04,
+      "venda": 3.64
+    },
+    "snc/287": {
+      "liga": 9.03,
+      "venda": 8.13
+    },
+    "dmu/432": {
+      "liga": 34.75,
+      "venda": 31.28
+    },
+    "eoc/82": {
+      "liga": 25.98,
+      "venda": 23.38
+    },
+    "soa/92": {
+      "liga": 84.9,
+      "venda": 76.41
+    },
+    "soa/98": {
+      "liga": 29.24,
+      "venda": 26.32
+    },
+    "sta/98": {
+      "liga": 19.89,
+      "venda": 17.9
+    },
+    "soa/94": {
+      "liga": 14.99,
+      "venda": 13.49
+    },
+    "sta/91/foil": {
+      "liga": 27.9,
+      "venda": 25.11
+    },
+    "sld/2351/foil": {
+      "liga": 93.99,
+      "venda": 84.59
+    },
+    "sld/2353": {
+      "liga": 39,
+      "venda": 35.1
+    },
+    "cmm/690": {
+      "liga": 59.95,
+      "venda": 53.96
+    },
+    "sld/2482": {
+      "liga": 52,
+      "venda": 46.8
+    },
+    "blc/86": {
+      "liga": 129.9,
+      "venda": 116.91
+    },
+    "mh1/204": {
+      "liga": 5.75,
+      "venda": 5.18
+    },
+    "ncc/338": {
+      "liga": 24.9,
+      "venda": 22.41
+    },
+    "neo/236": {
+      "liga": 0.74,
+      "venda": 0.67
+    },
+    "neo/226": {
+      "liga": 10.44,
+      "venda": 9.4
+    },
+    "mul/46": {
+      "liga": 0.25,
+      "venda": 0.23
+    },
+    "dmu/304": {
+      "liga": 0.25,
+      "venda": 0.23
+    },
+    "snc/366/foil": {
+      "liga": 4.7,
+      "venda": 4.23
+    },
+    "mkm/363": {
+      "liga": 3,
+      "venda": 2.7
+    },
+    "hob/211": {
+      "liga": 3.14,
+      "venda": 2.83
+    },
+    "slp/28/foil": {
+      "liga": 5.93,
+      "venda": 5.34
+    },
+    "snc/198": {
+      "liga": 0.19,
+      "venda": 0.17
+    },
+    "eoc/125": {
+      "liga": 5.57,
+      "venda": 5.01
+    },
+    "soi/272": {
+      "liga": 2,
+      "venda": 1.8
+    },
+    "eoc/182": {
+      "liga": 2.34,
+      "venda": 2.11
+    },
+    "ecc/147": {
+      "liga": 4.9,
+      "venda": 4.41
+    },
+    "chk/283/foil": {
+      "liga": 229.48,
+      "venda": 206.53
+    },
+    "sld/2818": {
+      "liga": 37,
+      "venda": 33.3
+    },
+    "msc/273": {
+      "liga": 0.18,
+      "venda": 0.16
+    },
+    "blc/302": {
+      "liga": 0.15,
+      "venda": 0.14
+    },
+    "trk/278/foil": {
+      "liga": 36.49,
+      "venda": 32.84
+    },
+    "ala/222/foil": {
+      "liga": 16.71,
+      "venda": 15.04
+    },
+    "eoc/185": {
+      "liga": 9.94,
+      "venda": 8.95
+    },
+    "tmc/79": {
+      "liga": 0.13,
+      "venda": 0.12
+    },
+    "eoc/20": {
+      "liga": 4.89,
+      "venda": 4.4
+    },
+    "blb/277": {
+      "liga": 1.25,
+      "venda": 1.13
+    },
+    "blb/276": {
+      "liga": 0.75,
+      "venda": 0.68
+    },
+    "blb/275": {
+      "liga": 0.89,
+      "venda": 0.8
+    },
+    "blb/274": {
+      "liga": 0.85,
+      "venda": 0.77
+    },
+    "blb/269": {
+      "liga": 1.25,
+      "venda": 1.13
+    },
+    "blb/268": {
+      "liga": 1.04,
+      "venda": 0.94
+    },
+    "blb/266": {
+      "liga": 0.75,
+      "venda": 0.68
+    },
+    "blb/267": {
+      "liga": 0.56,
+      "venda": 0.5
+    },
+    "inr/122": {
+      "liga": 99,
+      "venda": 89.1
+    },
+    "trc/540": {
+      "liga": 44,
+      "venda": 39.6
+    },
+    "bro/89/foil": {
+      "liga": 89.27,
+      "venda": 80.34
+    },
+    "eoc/149": {
+      "liga": 9.31,
+      "venda": 8.38
+    },
+    "lcc/322": {
+      "liga": 2.8,
+      "venda": 2.52
+    },
+    "frc/62": {
+      "liga": 4.5,
+      "venda": 4.05
+    },
+    "trc/575": {
+      "liga": 8,
+      "venda": 7.2
+    },
+    "brc/182": {
+      "liga": 1.96,
+      "venda": 1.76
+    },
+    "slc/1996": {
+      "liga": 85,
+      "venda": 76.5
+    },
+    "tmc/76": {
+      "liga": 2.5,
+      "venda": 2.25
+    },
+    "brc/181": {
+      "liga": 2.6,
+      "venda": 2.34
+    },
+    "frc/69": {
+      "liga": 3.43,
+      "venda": 3.09
+    },
+    "ncc/393": {
+      "liga": 3.09,
+      "venda": 2.78
+    },
+    "trc/505": {
+      "liga": 4.7,
+      "venda": 4.23
+    },
+    "thb/245": {
+      "liga": 0.86,
+      "venda": 0.77
+    },
+    "spg/160": {
+      "liga": 13.19,
+      "venda": 11.87
+    },
+    "c19/239": {
+      "liga": 1.5,
+      "venda": 1.35
+    },
+    "frc/56": {
+      "liga": 3.33,
+      "venda": 3
+    },
+    "tor/141": {
+      "liga": 8.9,
+      "venda": 8.01
     }
   }
 }

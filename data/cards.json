@@ -1,15 +1,15 @@
 [
   {
-    "id": "a4a2a4ce-a44b-480b-b1a2-94fb2514c082",
-    "name": "Frantic Search",
-    "printed_name": null,
-    "set": "cmm",
-    "set_name": "Commander Masters",
-    "collector_number": "632",
-    "lang": "en",
-    "rarity": "common",
+    "id": "78054457-48c3-4ce0-ab56-0c87d4e95212",
+    "name": "Poppet Stitcher // Poppet Factory",
+    "printed_name": "Suturador de Bonecos",
+    "set": "mid",
+    "set_name": "Innistrad: Midnight Hunt",
+    "collector_number": "71",
+    "lang": "pt",
+    "rarity": "mythic",
     "types": [
-      "instant"
+      "creature"
     ],
     "colors": [
       "U"
@@ -17,18 +17,124 @@
     "foil": true,
     "qty": 1,
     "images": [
-      "img/cards/a4a2a4ce-a44b-480b-b1a2-94fb2514c082.jpg"
+      "img/cards/78054457-48c3-4ce0-ab56-0c87d4e95212.jpg",
+      "img/cards/78054457-48c3-4ce0-ab56-0c87d4e95212-back.jpg"
     ]
   },
   {
-    "id": "ddad9f16-52d5-49de-82b0-b1a5294a9c44",
-    "name": "Unsummon",
+    "id": "85e32c7f-830b-41a3-9f7e-9b6016335cf1",
+    "name": "Rise from the Tides",
     "printed_name": null,
-    "set": "fra",
-    "set_name": "Reality Fracture",
-    "collector_number": "46",
+    "set": "f16",
+    "set_name": "Friday Night Magic 2016",
+    "collector_number": "10",
     "lang": "en",
-    "rarity": "common",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/85e32c7f-830b-41a3-9f7e-9b6016335cf1.jpg"
+    ]
+  },
+  {
+    "id": "20460489-3e66-44da-8003-ca28b1f3831b",
+    "name": "Stock Up",
+    "printed_name": "食糧補充",
+    "set": "soa",
+    "set_name": "Secrets of Strixhaven Mystical Archive",
+    "collector_number": "154",
+    "lang": "ja",
+    "rarity": "uncommon",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/20460489-3e66-44da-8003-ca28b1f3831b.jpg"
+    ]
+  },
+  {
+    "id": "34f0f4cb-1ef6-44cd-8cca-1d1e138c0344",
+    "name": "Time Warp",
+    "printed_name": "時間のねじれ",
+    "set": "sta",
+    "set_name": "Strixhaven Mystical Archive",
+    "collector_number": "85",
+    "lang": "ja",
+    "rarity": "mythic",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/34f0f4cb-1ef6-44cd-8cca-1d1e138c0344.jpg"
+    ]
+  },
+  {
+    "id": "3c5f48a9-4d6a-4ca6-b99e-d6b1dfac7e04",
+    "name": "Strategic Planning",
+    "printed_name": "巧みな軍略",
+    "set": "sta",
+    "set_name": "Strixhaven Mystical Archive",
+    "collector_number": "83",
+    "lang": "ja",
+    "rarity": "uncommon",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/3c5f48a9-4d6a-4ca6-b99e-d6b1dfac7e04.jpg"
+    ]
+  },
+  {
+    "id": "76e5bd95-4de8-4acc-8e6f-bbfbf55d57a9",
+    "name": "Compulsive Research",
+    "printed_name": "強迫的な研究",
+    "set": "sta",
+    "set_name": "Strixhaven Mystical Archive",
+    "collector_number": "77",
+    "lang": "ja",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/76e5bd95-4de8-4acc-8e6f-bbfbf55d57a9.jpg"
+    ]
+  },
+  {
+    "id": "7949ab59-cd09-4500-a323-5ba05392623f",
+    "name": "Whirlwind Denial",
+    "printed_name": "旋風のごとき否定",
+    "set": "sta",
+    "set_name": "Strixhaven Mystical Archive",
+    "collector_number": "86",
+    "lang": "ja",
+    "rarity": "uncommon",
     "types": [
       "instant"
     ],
@@ -38,16 +144,58 @@
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/ddad9f16-52d5-49de-82b0-b1a5294a9c44.jpg"
+      "img/cards/7949ab59-cd09-4500-a323-5ba05392623f.jpg"
     ]
   },
   {
-    "id": "0bf6f926-8dde-45ce-8aa6-966fbcf79a7f",
-    "name": "Distant Melody",
+    "id": "63cf067e-4d76-4676-85fa-ebfb0755440a",
+    "name": "Slither Blade",
     "printed_name": null,
-    "set": "sld",
-    "set_name": "Secret Lair Drop",
-    "collector_number": "1464",
+    "set": "akh",
+    "set_name": "Amonkhet",
+    "collector_number": "71",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/63cf067e-4d76-4676-85fa-ebfb0755440a.jpg"
+    ]
+  },
+  {
+    "id": "45e81487-8b8c-480b-922a-eaa9edc7201d",
+    "name": "Yuriko, Hope from the Shadows",
+    "printed_name": null,
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "collector_number": "226",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/45e81487-8b8c-480b-922a-eaa9edc7201d.jpg"
+    ]
+  },
+  {
+    "id": "794d09ae-a995-482f-848e-7f99477bd6f3",
+    "name": "Walk the Aeons",
+    "printed_name": null,
+    "set": "tsr",
+    "set_name": "Time Spiral Remastered",
+    "collector_number": "98",
     "lang": "en",
     "rarity": "rare",
     "types": [
@@ -59,16 +207,16 @@
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/0bf6f926-8dde-45ce-8aa6-966fbcf79a7f.jpg"
+      "img/cards/794d09ae-a995-482f-848e-7f99477bd6f3.jpg"
     ]
   },
   {
-    "id": "d1fcfeb4-1818-4e08-be4c-27b8a9dc12e6",
-    "name": "Faerie Seer",
+    "id": "95da9bc9-6ac5-432d-ac12-04088cc6c74d",
+    "name": "Mothdust Changeling",
     "printed_name": null,
-    "set": "mh1",
-    "set_name": "Modern Horizons",
-    "collector_number": "51",
+    "set": "mor",
+    "set_name": "Morningtide",
+    "collector_number": "42",
     "lang": "en",
     "rarity": "common",
     "types": [
@@ -80,226 +228,418 @@
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/d1fcfeb4-1818-4e08-be4c-27b8a9dc12e6.jpg"
+      "img/cards/95da9bc9-6ac5-432d-ac12-04088cc6c74d.jpg"
     ]
   },
   {
-    "id": "066de4d6-3fa4-44e0-ab02-8d97b603015a",
-    "name": "Loamcrafter Faun",
+    "id": "a807e7ee-0be2-49bc-a359-f4e5b8168cc0",
+    "name": "Faerie Seer",
     "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "99",
+    "set": "plst",
+    "set_name": "The List",
+    "collector_number": "MH1-51",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/a807e7ee-0be2-49bc-a359-f4e5b8168cc0.jpg"
+    ]
+  },
+  {
+    "id": "5fea7980-55e1-47c1-ab18-a89c976b55fc",
+    "name": "Ninja of the Deep Hours",
+    "printed_name": null,
+    "set": "c18",
+    "set_name": "Commander 2018",
+    "collector_number": "95",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/5fea7980-55e1-47c1-ab18-a89c976b55fc.jpg"
+    ]
+  },
+  {
+    "id": "b1e666d9-d2ba-49a6-a2c7-cd2639bf4663",
+    "name": "Prosperous Thief",
+    "printed_name": null,
+    "set": "neo",
+    "set_name": "Kamigawa: Neon Dynasty",
+    "collector_number": "336",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/b1e666d9-d2ba-49a6-a2c7-cd2639bf4663.jpg"
+    ]
+  },
+  {
+    "id": "c95bc785-6d4a-4157-9a29-270f88db0028",
+    "name": "Devastation Tide",
+    "printed_name": null,
+    "set": "ltc",
+    "set_name": "Tales of Middle-earth Commander",
+    "collector_number": "189",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/c95bc785-6d4a-4157-9a29-270f88db0028.jpg"
+    ]
+  },
+  {
+    "id": "2fb64a1b-5fc7-47be-a6f5-857e68b635ee",
+    "name": "Wonder",
+    "printed_name": null,
+    "set": "j21",
+    "set_name": "Jumpstart: Historic Horizons",
+    "collector_number": "279",
     "lang": "en",
     "rarity": "rare",
     "types": [
       "creature"
     ],
     "colors": [
-      "G"
+      "U"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/066de4d6-3fa4-44e0-ab02-8d97b603015a.jpg"
+      "img/cards/2fb64a1b-5fc7-47be-a6f5-857e68b635ee.jpg"
     ]
   },
   {
-    "id": "30444f88-5a7e-46bc-ab0c-17e62fae2457",
-    "name": "Groundskeeper",
+    "id": "fea827d5-3322-4cbe-a70a-490c6debbc71",
+    "name": "Mistblade Shinobi",
+    "printed_name": "Shinobi da Lâmina de Névoa",
+    "set": "bok",
+    "set_name": "Betrayers of Kamigawa",
+    "collector_number": "43",
+    "lang": "pt",
+    "rarity": "common",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/fea827d5-3322-4cbe-a70a-490c6debbc71.jpg"
+    ]
+  },
+  {
+    "id": "75c43923-7280-4ccb-810b-e8c38dd8a26f",
+    "name": "Moon-Circuit Hacker",
     "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "97",
+    "set": "neo",
+    "set_name": "Kamigawa: Neon Dynasty",
+    "collector_number": "334",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "creature",
+      "enchantment"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/75c43923-7280-4ccb-810b-e8c38dd8a26f.jpg"
+    ]
+  },
+  {
+    "id": "4a5e45ff-b03c-4968-9ff5-b2a5292da641",
+    "name": "Flood of Tears",
+    "printed_name": "Inundação de Lágrimas",
+    "set": "m20",
+    "set_name": "Core Set 2020",
+    "collector_number": "59",
+    "lang": "pt",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/4a5e45ff-b03c-4968-9ff5-b2a5292da641.jpg"
+    ]
+  },
+  {
+    "id": "5c2e92a6-6e18-490c-a39c-327f0ea5efa5",
+    "name": "Temporal Mastery",
+    "printed_name": null,
+    "set": "plst",
+    "set_name": "The List",
+    "collector_number": "MM3-54",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/5c2e92a6-6e18-490c-a39c-327f0ea5efa5.jpg"
+    ]
+  },
+  {
+    "id": "7a64c1a4-02ce-49d2-97f2-970b8c33672d",
+    "name": "Karn's Temporal Sundering",
+    "printed_name": null,
+    "set": "dom",
+    "set_name": "Dominaria",
+    "collector_number": "55",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/7a64c1a4-02ce-49d2-97f2-970b8c33672d.jpg"
+    ]
+  },
+  {
+    "id": "3983d71e-3c23-4b36-b331-08e0707d8245",
+    "name": "Tetsuko Umezawa, Fugitive",
+    "printed_name": null,
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "collector_number": "221",
     "lang": "en",
     "rarity": "uncommon",
     "types": [
       "creature"
     ],
     "colors": [
-      "G"
+      "U"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/30444f88-5a7e-46bc-ab0c-17e62fae2457.jpg"
+      "img/cards/3983d71e-3c23-4b36-b331-08e0707d8245.jpg"
     ]
   },
   {
-    "id": "d1974536-9e4f-4808-9e49-a036ec7bf65c",
-    "name": "Uurg, Spawn of Turg",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "127",
-    "lang": "en",
-    "rarity": "uncommon",
+    "id": "a11644b5-40cf-426b-99ea-27b29c4feda3",
+    "name": "Grazilaxx, Illithid Scholar",
+    "printed_name": "Grazilaxx, erudito ilícido",
+    "set": "clb",
+    "set_name": "Commander Legends: Battle for Baldur's Gate",
+    "collector_number": "723",
+    "lang": "es",
+    "rarity": "rare",
     "types": [
       "creature"
     ],
     "colors": [
-      "B",
-      "G"
+      "U"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/d1974536-9e4f-4808-9e49-a036ec7bf65c.jpg"
+      "img/cards/a11644b5-40cf-426b-99ea-27b29c4feda3.jpg"
     ]
   },
   {
-    "id": "5006eae5-3b77-45ab-a907-f5094b2eaf1f",
-    "name": "Juri, Master of the Revue",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "119",
-    "lang": "en",
-    "rarity": "uncommon",
+    "id": "d65fbd5c-703c-47c3-918b-d8d9b4cacb8b",
+    "name": "Thousand-Faced Shadow",
+    "printed_name": "Sombra de las mil caras",
+    "set": "neo",
+    "set_name": "Kamigawa: Neon Dynasty",
+    "collector_number": "86",
+    "lang": "es",
+    "rarity": "rare",
     "types": [
       "creature"
     ],
     "colors": [
-      "B",
-      "R"
+      "U"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg"
+      "img/cards/d65fbd5c-703c-47c3-918b-d8d9b4cacb8b.jpg"
     ]
   },
   {
-    "id": "cd5b9daf-6325-4eb4-a069-4a8cc7807884",
-    "name": "Laughing Mad",
+    "id": "96ac56ed-9166-46fe-9923-8531fe1d3b19",
+    "name": "Mist-Syndicate Naga",
+    "printed_name": "Naga do Sindicato das Brumas",
+    "set": "mh1",
+    "set_name": "Modern Horizons",
+    "collector_number": "58",
+    "lang": "pt",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/96ac56ed-9166-46fe-9923-8531fe1d3b19.jpg"
+    ]
+  },
+  {
+    "id": "3ca6fd0a-a97a-4052-9047-371acb7f7735",
+    "name": "Temporal Trespass",
+    "printed_name": "Transgressão Temporal",
+    "set": "frf",
+    "set_name": "Fate Reforged",
+    "collector_number": "55",
+    "lang": "pt",
+    "rarity": "mythic",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/3ca6fd0a-a97a-4052-9047-371acb7f7735.jpg"
+    ]
+  },
+  {
+    "id": "8fbbaebe-193e-44f6-a5c1-5bdc5c8a654b",
+    "name": "Complete the Circuit",
+    "printed_name": "Completar el circuito",
+    "set": "mom",
+    "set_name": "March of the Machine",
+    "collector_number": "52",
+    "lang": "es",
+    "rarity": "rare",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/8fbbaebe-193e-44f6-a5c1-5bdc5c8a654b.jpg"
+    ]
+  },
+  {
+    "id": "572b3180-9822-4885-b81c-b1bf8aca5a5e",
+    "name": "Dig Through Time",
     "printed_name": null,
-    "set": "fin",
-    "set_name": "Final Fantasy",
-    "collector_number": "143",
+    "set": "dsc",
+    "set_name": "Duskmourn: House of Horror Commander",
+    "collector_number": "115",
     "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/572b3180-9822-4885-b81c-b1bf8aca5a5e.jpg"
+    ]
+  },
+  {
+    "id": "4967955e-66ce-4df5-a9fa-305c3f8e2e25",
+    "name": "Curse of the Swine",
+    "printed_name": null,
+    "set": "tdc",
+    "set_name": "Tarkir: Dragonstorm Commander",
+    "collector_number": "149",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/4967955e-66ce-4df5-a9fa-305c3f8e2e25.jpg"
+    ]
+  },
+  {
+    "id": "52dd222b-cb1c-4c34-b50c-83269b7567f9",
+    "name": "Phantom Interference",
+    "printed_name": "Interferencia fantasmal",
+    "set": "otj",
+    "set_name": "Outlaws of Thunder Junction",
+    "collector_number": "61",
+    "lang": "es",
     "rarity": "common",
     "types": [
       "instant"
     ],
     "colors": [
-      "R"
-    ],
-    "foil": false,
-    "qty": 1,
-    "images": [
-      "img/cards/cd5b9daf-6325-4eb4-a069-4a8cc7807884.jpg"
-    ]
-  },
-  {
-    "id": "674f3a8a-4552-4289-b92a-06ce158f115c",
-    "name": "Mayhem Devil",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "121",
-    "lang": "en",
-    "rarity": "uncommon",
-    "types": [
-      "creature"
-    ],
-    "colors": [
-      "B",
-      "R"
-    ],
-    "foil": false,
-    "qty": 1,
-    "images": [
-      "img/cards/674f3a8a-4552-4289-b92a-06ce158f115c.jpg"
-    ]
-  },
-  {
-    "id": "67198b97-bac2-480f-aea8-12841e8884de",
-    "name": "Karplusan Forest",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "164",
-    "lang": "en",
-    "rarity": "rare",
-    "types": [
-      "land"
-    ],
-    "colors": [],
-    "foil": false,
-    "qty": 1,
-    "images": [
-      "img/cards/67198b97-bac2-480f-aea8-12841e8884de.jpg"
-    ]
-  },
-  {
-    "id": "f754b385-a28d-48de-a91f-2b4f33cc47f7",
-    "name": "Sorcerer Class",
-    "printed_name": null,
-    "set": "afr",
-    "set_name": "Adventures in the Forgotten Realms",
-    "collector_number": "233",
-    "lang": "en",
-    "rarity": "rare",
-    "types": [
-      "enchantment"
-    ],
-    "colors": [
-      "R",
       "U"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/f754b385-a28d-48de-a91f-2b4f33cc47f7.jpg"
+      "img/cards/52dd222b-cb1c-4c34-b50c-83269b7567f9.jpg"
     ]
   },
   {
-    "id": "d9f0d724-3b77-4cf6-a745-a04aca743312",
-    "name": "Llanowar Wastes",
+    "id": "5cdcc324-1427-453c-9940-c21f5d04c997",
+    "name": "Twinning Staff",
     "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "165",
+    "set": "ncc",
+    "set_name": "New Capenna Commander",
+    "collector_number": "383",
     "lang": "en",
     "rarity": "rare",
-    "types": [
-      "land"
-    ],
-    "colors": [],
-    "foil": false,
-    "qty": 1,
-    "images": [
-      "img/cards/d9f0d724-3b77-4cf6-a745-a04aca743312.jpg"
-    ]
-  },
-  {
-    "id": "2aa1f7c6-f888-4384-9626-f106571e164c",
-    "name": "Rocky Tar Pit",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "173",
-    "lang": "en",
-    "rarity": "uncommon",
-    "types": [
-      "land"
-    ],
-    "colors": [],
-    "foil": false,
-    "qty": 1,
-    "images": [
-      "img/cards/2aa1f7c6-f888-4384-9626-f106571e164c.jpg"
-    ]
-  },
-  {
-    "id": "3d994115-378d-4685-a5dc-e448831da434",
-    "name": "Arcane Signet",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "53",
-    "lang": "en",
-    "rarity": "common",
     "types": [
       "artifact"
     ],
@@ -307,98 +647,814 @@
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/3d994115-378d-4685-a5dc-e448831da434.jpg"
+      "img/cards/5cdcc324-1427-453c-9940-c21f5d04c997.jpg"
     ]
   },
   {
-    "id": "d312f4ca-909a-47df-91dc-dfb63838b5f5",
-    "name": "Festering Thicket",
+    "id": "7e8c867f-172f-4c17-9ca6-6b4aa853f525",
+    "name": "Talisman of Indulgence",
     "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "21",
+    "set": "trc",
+    "set_name": "Star Trek Commander",
+    "collector_number": "507",
     "lang": "en",
-    "rarity": "rare",
+    "rarity": "uncommon",
     "types": [
-      "land"
+      "artifact"
     ],
     "colors": [],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/d312f4ca-909a-47df-91dc-dfb63838b5f5.jpg"
+      "img/cards/7e8c867f-172f-4c17-9ca6-6b4aa853f525.jpg"
     ]
   },
   {
-    "id": "af373c1c-aeb8-48d9-9cea-dfd6d6c2ee87",
-    "name": "Sheltered Thicket",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "178",
-    "lang": "en",
-    "rarity": "rare",
+    "id": "e4f39f8a-f9e8-4d83-868d-522e56b14188",
+    "name": "Ornithopter",
+    "printed_name": "Ornitóptero",
+    "set": "dmr",
+    "set_name": "Dominaria Remastered",
+    "collector_number": "233",
+    "lang": "es",
+    "rarity": "common",
     "types": [
-      "land"
+      "creature",
+      "artifact"
     ],
     "colors": [],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/af373c1c-aeb8-48d9-9cea-dfd6d6c2ee87.jpg"
+      "img/cards/e4f39f8a-f9e8-4d83-868d-522e56b14188.jpg"
     ]
   },
   {
-    "id": "5d89a57c-d982-4d1d-beca-14f156b8c3e7",
-    "name": "Canyon Slough",
+    "id": "09a4578a-7dc6-4da3-93ee-913b10be5740",
+    "name": "Gingerbrute",
     "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "152",
-    "lang": "en",
-    "rarity": "rare",
-    "types": [
-      "land"
-    ],
-    "colors": [],
-    "foil": false,
-    "qty": 1,
-    "images": [
-      "img/cards/5d89a57c-d982-4d1d-beca-14f156b8c3e7.jpg"
-    ]
-  },
-  {
-    "id": "860c0808-3ec1-4182-bf83-783720a02780",
-    "name": "Skyshroud Claim",
-    "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "107",
+    "set": "woe",
+    "set_name": "Wilds of Eldraine",
+    "collector_number": "246",
     "lang": "en",
     "rarity": "common",
     "types": [
-      "sorcery"
+      "creature",
+      "artifact"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/09a4578a-7dc6-4da3-93ee-913b10be5740.jpg"
+    ]
+  },
+  {
+    "id": "3826d13f-e10f-4201-b680-51f826ff4ca9",
+    "name": "Scroll Rack",
+    "printed_name": null,
+    "set": "cmr",
+    "set_name": "Commander Legends",
+    "collector_number": "699",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
+      "artifact"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/3826d13f-e10f-4201-b680-51f826ff4ca9.jpg"
+    ]
+  },
+  {
+    "id": "246d2ce1-6926-4acc-810a-4894dc346b8b",
+    "name": "Solemn Simulacrum",
+    "printed_name": null,
+    "set": "m12",
+    "set_name": "Magic 2012",
+    "collector_number": "217",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature",
+      "artifact"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/246d2ce1-6926-4acc-810a-4894dc346b8b.jpg"
+    ]
+  },
+  {
+    "id": "3c2ea8af-7896-4e63-a369-53551a5b4367",
+    "name": "Goblin Bombardment",
+    "printed_name": "Bombardeio Goblin",
+    "set": "wot",
+    "set_name": "Wilds of Eldraine: Enchanting Tales",
+    "collector_number": "43",
+    "lang": "pt",
+    "rarity": "rare",
+    "types": [
+      "enchantment"
     ],
     "colors": [
-      "G"
+      "R"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/860c0808-3ec1-4182-bf83-783720a02780.jpg"
+      "img/cards/3c2ea8af-7896-4e63-a369-53551a5b4367.jpg"
     ]
   },
   {
-    "id": "3700a65c-6f54-4d56-9c6f-8364c45a058c",
-    "name": "Ringsight",
+    "id": "72de7010-3449-4fe1-bf2a-f4bd8feb74e9",
+    "name": "Agate Instigator",
     "printed_name": null,
-    "set": "ltr",
-    "set_name": "The Lord of the Rings: Tales of Middle-earth",
-    "collector_number": "220",
+    "set": "plst",
+    "set_name": "The List",
+    "collector_number": "BLC-21",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/72de7010-3449-4fe1-bf2a-f4bd8feb74e9.jpg"
+    ]
+  },
+  {
+    "id": "2c89261c-fff8-4145-9448-247a1f924409",
+    "name": "Purphoros, God of the Forge",
+    "printed_name": null,
+    "set": "plst",
+    "set_name": "The List",
+    "collector_number": "THS-135",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
+      "creature",
+      "enchantment"
+    ],
+    "colors": [
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/2c89261c-fff8-4145-9448-247a1f924409.jpg"
+    ]
+  },
+  {
+    "id": "bebb798b-9b0b-4e87-91e3-39d0aad98325",
+    "name": "Impact Tremors",
+    "printed_name": "Tremores de Impacto",
+    "set": "moc",
+    "set_name": "March of the Machine Commander",
+    "collector_number": "285",
+    "lang": "pt",
+    "rarity": "common",
+    "types": [
+      "enchantment"
+    ],
+    "colors": [
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/bebb798b-9b0b-4e87-91e3-39d0aad98325.jpg"
+    ]
+  },
+  {
+    "id": "cddb48cc-8eb1-47ce-90f0-7aad1e93e2c4",
+    "name": "Weftstalker Ardent",
+    "printed_name": null,
+    "set": "eoe",
+    "set_name": "Edge of Eternities",
+    "collector_number": "169",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/cddb48cc-8eb1-47ce-90f0-7aad1e93e2c4.jpg"
+    ]
+  },
+  {
+    "id": "0d1a33b3-f098-4043-90a3-721a924df37d",
+    "name": "Diabolic Tutor",
+    "printed_name": null,
+    "set": "cmd",
+    "set_name": "Commander 2011",
+    "collector_number": "77",
     "lang": "en",
     "rarity": "uncommon",
     "types": [
       "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/0d1a33b3-f098-4043-90a3-721a924df37d.jpg"
+    ]
+  },
+  {
+    "id": "03bdcf52-50b8-42c0-9665-931d83f5f314",
+    "name": "Black Sun's Zenith",
+    "printed_name": null,
+    "set": "mbs",
+    "set_name": "Mirrodin Besieged",
+    "collector_number": "39",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/03bdcf52-50b8-42c0-9665-931d83f5f314.jpg"
+    ]
+  },
+  {
+    "id": "c178227f-3b66-45f7-9838-dff70f1f2003",
+    "name": "Ghoulish Procession",
+    "printed_name": null,
+    "set": "inr",
+    "set_name": "Innistrad Remastered",
+    "collector_number": "110",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "enchantment"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/c178227f-3b66-45f7-9838-dff70f1f2003.jpg"
+    ]
+  },
+  {
+    "id": "1b2c44f7-7b54-4cdf-8f53-ab78c515795b",
+    "name": "Lethal Scheme",
+    "printed_name": null,
+    "set": "pip",
+    "set_name": "Fallout",
+    "collector_number": "185",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/1b2c44f7-7b54-4cdf-8f53-ab78c515795b.jpg"
+    ]
+  },
+  {
+    "id": "c8f508dc-7c7d-47e8-a4ef-0e8fd99cbd74",
+    "name": "Increasing Ambition",
+    "printed_name": null,
+    "set": "dka",
+    "set_name": "Dark Ascension",
+    "collector_number": "69",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/c8f508dc-7c7d-47e8-a4ef-0e8fd99cbd74.jpg"
+    ]
+  },
+  {
+    "id": "eb4ebca3-2083-41f8-9fcf-a90c9194b204",
+    "name": "Curtains' Call",
+    "printed_name": "Cai o Pano",
+    "set": "c16",
+    "set_name": "Commander 2016",
+    "collector_number": "13",
+    "lang": "pt",
+    "rarity": "rare",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/eb4ebca3-2083-41f8-9fcf-a90c9194b204.jpg"
+    ]
+  },
+  {
+    "id": "92218f51-5b3f-4c4f-b472-7c03daaccc03",
+    "name": "Jadar, Ghoulcaller of Nephalia",
+    "printed_name": null,
+    "set": "dbl",
+    "set_name": "Innistrad: Double Feature",
+    "collector_number": "108",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/92218f51-5b3f-4c4f-b472-7c03daaccc03.jpg"
+    ]
+  },
+  {
+    "id": "f41d6c9a-44a5-4815-a885-14c34dc27c04",
+    "name": "Breach the Multiverse",
+    "printed_name": "Invadir o Multiverso",
+    "set": "mom",
+    "set_name": "March of the Machine",
+    "collector_number": "94",
+    "lang": "pt",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/f41d6c9a-44a5-4815-a885-14c34dc27c04.jpg"
+    ]
+  },
+  {
+    "id": "060b7e5f-5b40-4efc-9fad-4cebf40b654b",
+    "name": "Infernal Grasp",
+    "printed_name": null,
+    "set": "eoc",
+    "set_name": "Edge of Eternities Commander",
+    "collector_number": "84",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/060b7e5f-5b40-4efc-9fad-4cebf40b654b.jpg"
+    ]
+  },
+  {
+    "id": "f11d7311-4066-4a5d-ba28-9857fa707a0b",
+    "name": "Exsanguinate",
+    "printed_name": null,
+    "set": "fdn",
+    "set_name": "Foundations",
+    "collector_number": "173",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/f11d7311-4066-4a5d-ba28-9857fa707a0b.jpg"
+    ]
+  },
+  {
+    "id": "cda3502a-0d75-4216-80ac-fa4e78f119d3",
+    "name": "Changeling Outcast",
+    "printed_name": null,
+    "set": "plst",
+    "set_name": "The List",
+    "collector_number": "MH1-82",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/cda3502a-0d75-4216-80ac-fa4e78f119d3.jpg"
+    ]
+  },
+  {
+    "id": "9ea9d072-aa98-405e-a475-26f93cc37e53",
+    "name": "Splinter, Hamato Yoshi",
+    "printed_name": null,
+    "set": "tmt",
+    "set_name": "Teenage Mutant Ninja Turtles",
+    "collector_number": "79",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/9ea9d072-aa98-405e-a475-26f93cc37e53.jpg"
+    ]
+  },
+  {
+    "id": "a40c2274-250c-4aa1-8c28-7d963d31435f",
+    "name": "Cover of Darkness",
+    "printed_name": null,
+    "set": "acr",
+    "set_name": "Assassin's Creed",
+    "collector_number": "163",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "enchantment"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/a40c2274-250c-4aa1-8c28-7d963d31435f.jpg"
+    ]
+  },
+  {
+    "id": "f1168f11-759d-4125-800f-f18816da025c",
+    "name": "Infernal Grasp",
+    "printed_name": null,
+    "set": "inr",
+    "set_name": "Innistrad Remastered",
+    "collector_number": "310",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/f1168f11-759d-4125-800f-f18816da025c.jpg"
+    ]
+  },
+  {
+    "id": "086f97e9-8b62-44f3-b467-149c2ac5ca78",
+    "name": "Opposition Agent",
+    "printed_name": null,
+    "set": "cmr",
+    "set_name": "Commander Legends",
+    "collector_number": "141",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/086f97e9-8b62-44f3-b467-149c2ac5ca78.jpg"
+    ]
+  },
+  {
+    "id": "7111e3e9-7175-4231-976c-c73e7d4cb40d",
+    "name": "Splinter's Technique",
+    "printed_name": null,
+    "set": "tmt",
+    "set_name": "Teenage Mutant Ninja Turtles",
+    "collector_number": "233",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/7111e3e9-7175-4231-976c-c73e7d4cb40d.jpg"
+    ]
+  },
+  {
+    "id": "1b1e0787-f35d-42e4-b832-d4b0765da4c4",
+    "name": "Go for the Throat",
+    "printed_name": "Atacar na Jugular",
+    "set": "mic",
+    "set_name": "Midnight Hunt Commander",
+    "collector_number": "119",
+    "lang": "pt",
+    "rarity": "uncommon",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/1b1e0787-f35d-42e4-b832-d4b0765da4c4.jpg"
+    ]
+  },
+  {
+    "id": "07a48566-47cd-4214-879d-13bc76d2c1d2",
+    "name": "Skullsnatcher",
+    "printed_name": null,
+    "set": "pca",
+    "set_name": "Planechase Anthology",
+    "collector_number": "36",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/07a48566-47cd-4214-879d-13bc76d2c1d2.jpg"
+    ]
+  },
+  {
+    "id": "e6ed570a-527d-4219-aa1e-dc499af75a19",
+    "name": "Shadow of Mortality",
+    "printed_name": "Sombra da Mortalidade",
+    "set": "snc",
+    "set_name": "Streets of New Capenna",
+    "collector_number": "287",
+    "lang": "pt",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/e6ed570a-527d-4219-aa1e-dc499af75a19.jpg"
+    ]
+  },
+  {
+    "id": "8c604e4a-eeca-43e0-ab3b-20fa2fb23033",
+    "name": "Cut Down",
+    "printed_name": "Elidir",
+    "set": "dmu",
+    "set_name": "Dominaria United",
+    "collector_number": "432",
+    "lang": "pt",
+    "rarity": "uncommon",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/8c604e4a-eeca-43e0-ab3b-20fa2fb23033.jpg"
+    ]
+  },
+  {
+    "id": "f96223d0-04c4-40c2-87a9-0c6bc74adddb",
+    "name": "Braids, Arisen Nightmare",
+    "printed_name": null,
+    "set": "eoc",
+    "set_name": "Edge of Eternities Commander",
+    "collector_number": "82",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/f96223d0-04c4-40c2-87a9-0c6bc74adddb.jpg"
+    ]
+  },
+  {
+    "id": "a4db7d4c-eb99-41e3-bdf1-4ecd4b877f07",
+    "name": "Culling the Weak",
+    "printed_name": "弱者選別",
+    "set": "soa",
+    "set_name": "Secrets of Strixhaven Mystical Archive",
+    "collector_number": "92",
+    "lang": "ja",
+    "rarity": "rare",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/a4db7d4c-eb99-41e3-bdf1-4ecd4b877f07.jpg"
+    ]
+  },
+  {
+    "id": "988f9e6f-4ba2-4f6f-8733-23ba838179ac",
+    "name": "Smallpox",
+    "printed_name": "小悪疫",
+    "set": "soa",
+    "set_name": "Secrets of Strixhaven Mystical Archive",
+    "collector_number": "98",
+    "lang": "ja",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/988f9e6f-4ba2-4f6f-8733-23ba838179ac.jpg"
+    ]
+  },
+  {
+    "id": "f9e6276c-0b80-4d11-b889-8a24b210c4f0",
+    "name": "Village Rites",
+    "printed_name": "村の儀式",
+    "set": "sta",
+    "set_name": "Strixhaven Mystical Archive",
+    "collector_number": "98",
+    "lang": "ja",
+    "rarity": "uncommon",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/f9e6276c-0b80-4d11-b889-8a24b210c4f0.jpg"
+    ]
+  },
+  {
+    "id": "712c609e-5989-4e38-898f-83e0a913c977",
+    "name": "Feed the Swarm",
+    "printed_name": "大群への給餌",
+    "set": "soa",
+    "set_name": "Secrets of Strixhaven Mystical Archive",
+    "collector_number": "94",
+    "lang": "ja",
+    "rarity": "uncommon",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/712c609e-5989-4e38-898f-83e0a913c977.jpg"
+    ]
+  },
+  {
+    "id": "a6565f48-185f-4977-8edc-4840b784d29d",
+    "name": "Doom Blade",
+    "printed_name": "破滅の刃",
+    "set": "sta",
+    "set_name": "Strixhaven Mystical Archive",
+    "collector_number": "91",
+    "lang": "ja",
+    "rarity": "rare",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/a6565f48-185f-4977-8edc-4840b784d29d.jpg"
+    ]
+  },
+  {
+    "id": "97d42d32-c9c8-4def-a48b-0590ea572e33",
+    "name": "Bloodghast",
+    "printed_name": null,
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "collector_number": "2351",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/97d42d32-c9c8-4def-a48b-0590ea572e33.jpg"
+    ]
+  },
+  {
+    "id": "06dcfe74-1cdd-432f-b449-4dbba6671c5f",
+    "name": "Anhelo, the Painter",
+    "printed_name": null,
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "collector_number": "2353",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/06dcfe74-1cdd-432f-b449-4dbba6671c5f.jpg"
+    ]
+  },
+  {
+    "id": "f43fe61f-513e-4308-8194-99f73c6fa972",
+    "name": "Yuriko, the Tiger's Shadow",
+    "printed_name": null,
+    "set": "cmm",
+    "set_name": "Commander Masters",
+    "collector_number": "690",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
     ],
     "colors": [
       "B",
@@ -407,7 +1463,534 @@
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/3700a65c-6f54-4d56-9c6f-8364c45a058c.jpg"
+      "img/cards/f43fe61f-513e-4308-8194-99f73c6fa972.jpg"
+    ]
+  },
+  {
+    "id": "e419afcd-c123-4ec6-b669-8240d9daea88",
+    "name": "Notion Thief",
+    "printed_name": null,
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "collector_number": "2482",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/e419afcd-c123-4ec6-b669-8240d9daea88.jpg"
+    ]
+  },
+  {
+    "id": "7204e5b5-fdd1-4831-8dfa-d4d02ccaaf4d",
+    "name": "Baleful Strix",
+    "printed_name": null,
+    "set": "blc",
+    "set_name": "Bloomburrow Commander",
+    "collector_number": "86",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature",
+      "artifact"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/7204e5b5-fdd1-4831-8dfa-d4d02ccaaf4d.jpg"
+    ]
+  },
+  {
+    "id": "65fc0f5a-7296-4af7-8880-3085d6fde1f5",
+    "name": "Ingenious Infiltrator",
+    "printed_name": "Infiltradora ingeniosa",
+    "set": "mh1",
+    "set_name": "Modern Horizons",
+    "collector_number": "204",
+    "lang": "es",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/65fc0f5a-7296-4af7-8880-3085d6fde1f5.jpg"
+    ]
+  },
+  {
+    "id": "bcdf9f95-fd4c-43c5-96f2-613c8966245c",
+    "name": "Fallen Shinobi",
+    "printed_name": "Shinobi caída",
+    "set": "ncc",
+    "set_name": "New Capenna Commander",
+    "collector_number": "338",
+    "lang": "es",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/bcdf9f95-fd4c-43c5-96f2-613c8966245c.jpg"
+    ]
+  },
+  {
+    "id": "cacc36d9-4c4b-43b2-a8b4-d265deb1e6b2",
+    "name": "Silver-Fur Master",
+    "printed_name": null,
+    "set": "neo",
+    "set_name": "Kamigawa: Neon Dynasty",
+    "collector_number": "236",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/cacc36d9-4c4b-43b2-a8b4-d265deb1e6b2.jpg"
+    ]
+  },
+  {
+    "id": "24bd788f-72a9-42ba-9a69-ef6111fee40b",
+    "name": "Kaito, Bane of Nightmares",
+    "printed_name": null,
+    "set": "pdsk",
+    "set_name": "Duskmourn: House of Horror Promos",
+    "collector_number": "220p",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
+      "planeswalker"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/24bd788f-72a9-42ba-9a69-ef6111fee40b.jpg"
+    ]
+  },
+  {
+    "id": "2d35a710-3008-4e27-8afd-6e83329f9917",
+    "name": "Kaito Shizuki",
+    "printed_name": null,
+    "set": "neo",
+    "set_name": "Kamigawa: Neon Dynasty",
+    "collector_number": "226",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
+      "planeswalker"
+    ],
+    "colors": [
+      "B",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/2d35a710-3008-4e27-8afd-6e83329f9917.jpg"
+    ]
+  },
+  {
+    "id": "0f87787d-fcb4-440b-9107-e0092e7e0223",
+    "name": "Juri, Master of the Revue",
+    "printed_name": "Juri, Mestre da Trupe",
+    "set": "mul",
+    "set_name": "Multiverse Legends",
+    "collector_number": "46",
+    "lang": "pt",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/0f87787d-fcb4-440b-9107-e0092e7e0223.jpg"
+    ]
+  },
+  {
+    "id": "17a69053-22a7-4846-8ddc-30ac420f33b7",
+    "name": "Lagomos, Hand of Hatred",
+    "printed_name": "Lagomos, Mão do Ódio",
+    "set": "dmu",
+    "set_name": "Dominaria United",
+    "collector_number": "304",
+    "lang": "pt",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/17a69053-22a7-4846-8ddc-30ac420f33b7.jpg"
+    ]
+  },
+  {
+    "id": "b31458c7-c1ad-44dd-9c9f-b4a16f1fad0e",
+    "name": "Cormela, Glamour Thief",
+    "printed_name": null,
+    "set": "snc",
+    "set_name": "Streets of New Capenna",
+    "collector_number": "366",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R",
+      "U"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/b31458c7-c1ad-44dd-9c9f-b4a16f1fad0e.jpg"
+    ]
+  },
+  {
+    "id": "fc220d51-b545-4414-9f2e-d3bfe53dcbd8",
+    "name": "Judith, Carnage Connoisseur",
+    "printed_name": null,
+    "set": "mkm",
+    "set_name": "Murders at Karlov Manor",
+    "collector_number": "363",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/fc220d51-b545-4414-9f2e-d3bfe53dcbd8.jpg"
+    ]
+  },
+  {
+    "id": "c4a071b0-bdc5-46a2-95f6-fc6bf489a3bc",
+    "name": "Xantcha, Sleeper Agent",
+    "printed_name": null,
+    "set": "plst",
+    "set_name": "The List",
+    "collector_number": "C18-50",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/c4a071b0-bdc5-46a2-95f6-fc6bf489a3bc.jpg"
+    ]
+  },
+  {
+    "id": "a2ba9d82-83b6-43dd-8eb8-2401be0df754",
+    "name": "Bolg's Company",
+    "printed_name": null,
+    "set": "hob",
+    "set_name": "The Hobbit",
+    "collector_number": "211",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/a2ba9d82-83b6-43dd-8eb8-2401be0df754.jpg"
+    ]
+  },
+  {
+    "id": "e7c570c4-6637-4269-a59f-6448d85dfc50",
+    "name": "Mayhem Devil",
+    "printed_name": null,
+    "set": "slp",
+    "set_name": "Secret Lair Promo",
+    "collector_number": "28",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "creature"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/e7c570c4-6637-4269-a59f-6448d85dfc50.jpg"
+    ]
+  },
+  {
+    "id": "469a0f03-7874-453d-b9e4-275c13244f4a",
+    "name": "Maestros Ascendancy",
+    "printed_name": null,
+    "set": "snc",
+    "set_name": "Streets of New Capenna",
+    "collector_number": "198",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "enchantment"
+    ],
+    "colors": [
+      "B",
+      "R",
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/469a0f03-7874-453d-b9e4-275c13244f4a.jpg"
+    ]
+  },
+  {
+    "id": "64b67170-1602-4050-80c0-ade2a6cac211",
+    "name": "Rakdos Charm",
+    "printed_name": null,
+    "set": "eoc",
+    "set_name": "Edge of Eternities Commander",
+    "collector_number": "125",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "B",
+      "R"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/64b67170-1602-4050-80c0-ade2a6cac211.jpg"
+    ]
+  },
+  {
+    "id": "3c26ee31-7e2a-4eed-b448-04989fb57523",
+    "name": "Foreboding Ruins",
+    "printed_name": null,
+    "set": "soi",
+    "set_name": "Shadows over Innistrad",
+    "collector_number": "272",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/3c26ee31-7e2a-4eed-b448-04989fb57523.jpg"
+    ]
+  },
+  {
+    "id": "ea5c3d9e-13e7-492d-80b8-d6dd42895f33",
+    "name": "Smoldering Marsh",
+    "printed_name": null,
+    "set": "eoc",
+    "set_name": "Edge of Eternities Commander",
+    "collector_number": "182",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/ea5c3d9e-13e7-492d-80b8-d6dd42895f33.jpg"
+    ]
+  },
+  {
+    "id": "92964d76-3a01-4ab6-abf9-66b754708f90",
+    "name": "Dragonskull Summit",
+    "printed_name": null,
+    "set": "ecc",
+    "set_name": "Lorwyn Eclipsed Commander",
+    "collector_number": "147",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/92964d76-3a01-4ab6-abf9-66b754708f90.jpg"
+    ]
+  },
+  {
+    "id": "2de9a046-3db1-436e-b666-ba96e2e8c5db",
+    "name": "Shizo, Death's Storehouse",
+    "printed_name": null,
+    "set": "chk",
+    "set_name": "Champions of Kamigawa",
+    "collector_number": "283",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/2de9a046-3db1-436e-b666-ba96e2e8c5db.jpg"
+    ]
+  },
+  {
+    "id": "e571614b-cef1-4e44-bfe4-0029db9694eb",
+    "name": "Treasure Vault",
+    "printed_name": null,
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "collector_number": "2818",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "artifact",
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/e571614b-cef1-4e44-bfe4-0029db9694eb.jpg"
+    ]
+  },
+  {
+    "id": "a81f924b-0527-4311-8120-9bfff71524f6",
+    "name": "Terramorphic Expanse",
+    "printed_name": null,
+    "set": "msc",
+    "set_name": "Marvel Super Heroes Commander",
+    "collector_number": "273",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/a81f924b-0527-4311-8120-9bfff71524f6.jpg"
+    ]
+  },
+  {
+    "id": "516d6669-929e-4884-ae92-9a98cb7f9376",
+    "name": "Evolving Wilds",
+    "printed_name": null,
+    "set": "blc",
+    "set_name": "Bloomburrow Commander",
+    "collector_number": "302",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/516d6669-929e-4884-ae92-9a98cb7f9376.jpg"
+    ]
+  },
+  {
+    "id": "1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316",
+    "name": "Blood Crypt",
+    "printed_name": null,
+    "set": "trk",
+    "set_name": "Star Trek",
+    "collector_number": "278",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg"
+    ]
+  },
+  {
+    "id": "94da8e38-77a4-4d25-9e1f-f33c246f60c8",
+    "name": "Crumbling Necropolis",
+    "printed_name": null,
+    "set": "ala",
+    "set_name": "Shards of Alara",
+    "collector_number": "222",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/94da8e38-77a4-4d25-9e1f-f33c246f60c8.jpg"
     ]
   },
   {
@@ -430,65 +2013,660 @@
     ]
   },
   {
-    "id": "d25856c9-cb3d-44d9-905e-007f1af65c06",
-    "name": "World Breaker",
+    "id": "b7c7d0c0-ada6-4c89-b47b-977e35e67b39",
+    "name": "Thriving Moor",
     "printed_name": null,
-    "set": "eoc",
-    "set_name": "Edge of Eternities Commander",
-    "collector_number": "112",
+    "set": "tmc",
+    "set_name": "Teenage Mutant Ninja Turtles Eternal",
+    "collector_number": "79",
     "lang": "en",
-    "rarity": "mythic",
+    "rarity": "common",
     "types": [
-      "creature"
+      "land"
     ],
     "colors": [],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/d25856c9-cb3d-44d9-905e-007f1af65c06.jpg"
+      "img/cards/b7c7d0c0-ada6-4c89-b47b-977e35e67b39.jpg"
     ]
   },
   {
-    "id": "900de725-741b-4b25-8e40-78ed7575a83f",
-    "name": "Hammer of Purphoros",
+    "id": "25b57aaf-04fa-463d-8516-40fccd24d6ed",
+    "name": "Eumidian Hatchery",
     "printed_name": null,
     "set": "eoc",
     "set_name": "Edge of Eternities Commander",
-    "collector_number": "88",
+    "collector_number": "20",
     "lang": "en",
     "rarity": "rare",
     "types": [
-      "artifact",
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/25b57aaf-04fa-463d-8516-40fccd24d6ed.jpg"
+    ]
+  },
+  {
+    "id": "8a38bea4-2d1b-442b-aad5-ab1a0ae67aac",
+    "name": "Mountain",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "277",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/8a38bea4-2d1b-442b-aad5-ab1a0ae67aac.jpg"
+    ]
+  },
+  {
+    "id": "0b384d24-8771-4860-8fc1-1b74217f1c4c",
+    "name": "Mountain",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "276",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/0b384d24-8771-4860-8fc1-1b74217f1c4c.jpg"
+    ]
+  },
+  {
+    "id": "02244055-cbeb-4074-9482-42ec20721312",
+    "name": "Mountain",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "275",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/02244055-cbeb-4074-9482-42ec20721312.jpg"
+    ]
+  },
+  {
+    "id": "c1bba8fb-d763-4efa-8db1-e5e81994b5f9",
+    "name": "Mountain",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "274",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/c1bba8fb-d763-4efa-8db1-e5e81994b5f9.jpg"
+    ]
+  },
+  {
+    "id": "2a9db98e-9f1d-4139-95c5-49f9d17a2107",
+    "name": "Island",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "269",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/2a9db98e-9f1d-4139-95c5-49f9d17a2107.jpg"
+    ]
+  },
+  {
+    "id": "408eb23f-13fa-4f98-b316-18e3057f9136",
+    "name": "Island",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "268",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 2,
+    "images": [
+      "img/cards/408eb23f-13fa-4f98-b316-18e3057f9136.jpg"
+    ]
+  },
+  {
+    "id": "106a5332-0104-4ec9-9e1f-806381ae4cad",
+    "name": "Island",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "266",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/106a5332-0104-4ec9-9e1f-806381ae4cad.jpg"
+    ]
+  },
+  {
+    "id": "f7b92adb-a384-4e03-8ba7-1e41b9fb2516",
+    "name": "Island",
+    "printed_name": null,
+    "set": "blb",
+    "set_name": "Bloomburrow",
+    "collector_number": "267",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/f7b92adb-a384-4e03-8ba7-1e41b9fb2516.jpg"
+    ]
+  },
+  {
+    "id": "70d0540f-93c6-4af5-ab2d-65e6c03001c7",
+    "name": "The Meathook Massacre",
+    "printed_name": null,
+    "set": "inr",
+    "set_name": "Innistrad Remastered",
+    "collector_number": "122",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
       "enchantment"
     ],
     "colors": [
-      "R"
+      "B"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/900de725-741b-4b25-8e40-78ed7575a83f.jpg"
+      "img/cards/70d0540f-93c6-4af5-ab2d-65e6c03001c7.jpg"
     ]
   },
   {
-    "id": "0343916d-1b65-4e95-aef1-e72dbcebf0c4",
-    "name": "Opera Love Song",
+    "id": "5667b84e-38d1-4583-80ec-2c4584a81ee8",
+    "name": "Morphic Pool",
     "printed_name": null,
-    "set": "fin",
-    "set_name": "Final Fantasy",
-    "collector_number": "147",
+    "set": "trc",
+    "set_name": "Star Trek Commander",
+    "collector_number": "540",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/5667b84e-38d1-4583-80ec-2c4584a81ee8.jpg"
+    ]
+  },
+  {
+    "id": "5cbc52cb-e212-4e48-a8fc-bc87ff1e7235",
+    "name": "Diabolic Intent",
+    "printed_name": "Intento Diabolico",
+    "set": "bro",
+    "set_name": "The Brothers' War",
+    "collector_number": "89",
+    "lang": "it",
+    "rarity": "rare",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "B"
+    ],
+    "foil": true,
+    "qty": 1,
+    "images": [
+      "img/cards/5cbc52cb-e212-4e48-a8fc-bc87ff1e7235.jpg"
+    ]
+  },
+  {
+    "id": "b0c6fb5e-07e2-4d22-be19-60592f00584a",
+    "name": "Bojuka Bog",
+    "printed_name": null,
+    "set": "eoc",
+    "set_name": "Edge of Eternities Commander",
+    "collector_number": "149",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/b0c6fb5e-07e2-4d22-be19-60592f00584a.jpg"
+    ]
+  },
+  {
+    "id": "1fee96d0-f470-4ddd-a9ac-9dc724f801b0",
+    "name": "Choked Estuary",
+    "printed_name": null,
+    "set": "lcc",
+    "set_name": "The Lost Caverns of Ixalan Commander",
+    "collector_number": "322",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/1fee96d0-f470-4ddd-a9ac-9dc724f801b0.jpg"
+    ]
+  },
+  {
+    "id": "78d5366f-eb6d-4ec1-880b-111872863766",
+    "name": "Talisman of Dominance",
+    "printed_name": null,
+    "set": "frc",
+    "set_name": "Reality Fracture Commander",
+    "collector_number": "62",
     "lang": "en",
     "rarity": "uncommon",
+    "types": [
+      "artifact"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/78d5366f-eb6d-4ec1-880b-111872863766.jpg"
+    ]
+  },
+  {
+    "id": "e0747d8a-c878-496f-bdb0-0dddae536e7c",
+    "name": "Underground River",
+    "printed_name": null,
+    "set": "trc",
+    "set_name": "Star Trek Commander",
+    "collector_number": "575",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/e0747d8a-c878-496f-bdb0-0dddae536e7c.jpg"
+    ]
+  },
+  {
+    "id": "012b9371-45e0-4e06-ad7a-4c52d1d38262",
+    "name": "Dimir Aqueduct",
+    "printed_name": null,
+    "set": "brc",
+    "set_name": "The Brothers' War Commander",
+    "collector_number": "182",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/012b9371-45e0-4e06-ad7a-4c52d1d38262.jpg"
+    ]
+  },
+  {
+    "id": "9911cc02-ef9a-458b-94d2-50af92ad6628",
+    "name": "Lim-Dûl's Vault",
+    "printed_name": null,
+    "set": "slc",
+    "set_name": "Secret Lair Countdown",
+    "collector_number": "1996",
+    "lang": "en",
+    "rarity": "rare",
     "types": [
       "instant"
     ],
     "colors": [
-      "R"
+      "B",
+      "U"
     ],
     "foil": false,
     "qty": 1,
     "images": [
-      "img/cards/0343916d-1b65-4e95-aef1-e72dbcebf0c4.jpg"
+      "img/cards/9911cc02-ef9a-458b-94d2-50af92ad6628.jpg"
+    ]
+  },
+  {
+    "id": "7ab0a5f2-5260-403d-9522-954efc91e96d",
+    "name": "Sunken Hollow",
+    "printed_name": null,
+    "set": "tmc",
+    "set_name": "Teenage Mutant Ninja Turtles Eternal",
+    "collector_number": "76",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/7ab0a5f2-5260-403d-9522-954efc91e96d.jpg"
+    ]
+  },
+  {
+    "id": "f42ef8fb-53ce-49bd-a464-b09a94801edd",
+    "name": "Darkwater Catacombs",
+    "printed_name": null,
+    "set": "brc",
+    "set_name": "The Brothers' War Commander",
+    "collector_number": "181",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/f42ef8fb-53ce-49bd-a464-b09a94801edd.jpg"
+    ]
+  },
+  {
+    "id": "4acb0f92-74be-40e8-b70e-61c4aaaeb47b",
+    "name": "Drowned Catacomb",
+    "printed_name": null,
+    "set": "frc",
+    "set_name": "Reality Fracture Commander",
+    "collector_number": "69",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/4acb0f92-74be-40e8-b70e-61c4aaaeb47b.jpg"
+    ]
+  },
+  {
+    "id": "3fee9474-0c05-47f8-86ca-84638e765321",
+    "name": "Choked Estuary",
+    "printed_name": null,
+    "set": "ncc",
+    "set_name": "New Capenna Commander",
+    "collector_number": "393",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/3fee9474-0c05-47f8-86ca-84638e765321.jpg"
+    ]
+  },
+  {
+    "id": "4cfcaacc-216d-4872-8a7a-27eace8039ed",
+    "name": "Talisman of Dominance",
+    "printed_name": null,
+    "set": "trc",
+    "set_name": "Star Trek Commander",
+    "collector_number": "505",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "artifact"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/4cfcaacc-216d-4872-8a7a-27eace8039ed.jpg"
+    ]
+  },
+  {
+    "id": "e3d4fd29-dab5-481f-94c9-eeb70f3c29dd",
+    "name": "Temple of Deceit",
+    "printed_name": null,
+    "set": "thb",
+    "set_name": "Theros Beyond Death",
+    "collector_number": "245",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/e3d4fd29-dab5-481f-94c9-eeb70f3c29dd.jpg"
+    ]
+  },
+  {
+    "id": "66ddce56-3d5c-4a9d-af27-56cc01b30c25",
+    "name": "Austere Command",
+    "printed_name": null,
+    "set": "spg",
+    "set_name": "Special Guests",
+    "collector_number": "160",
+    "lang": "en",
+    "rarity": "mythic",
+    "types": [
+      "sorcery"
+    ],
+    "colors": [
+      "W"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/66ddce56-3d5c-4a9d-af27-56cc01b30c25.jpg"
+    ]
+  },
+  {
+    "id": "c7aa0279-14ad-483a-b3c7-891d70cec7d8",
+    "name": "Dimir Aqueduct",
+    "printed_name": null,
+    "set": "c19",
+    "set_name": "Commander 2019",
+    "collector_number": "239",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/c7aa0279-14ad-483a-b3c7-891d70cec7d8.jpg"
+    ]
+  },
+  {
+    "id": "1aea300d-7ac2-4faa-b9fd-d25a892a31e5",
+    "name": "Shipwreck Marsh",
+    "printed_name": null,
+    "set": "pfra",
+    "set_name": "Reality Fracture Promos",
+    "collector_number": "189p",
+    "lang": "en",
+    "rarity": "rare",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/1aea300d-7ac2-4faa-b9fd-d25a892a31e5.jpg"
+    ]
+  },
+  {
+    "id": "0862060d-3198-4eeb-af8c-efeb27f42a99",
+    "name": "Dimir Signet",
+    "printed_name": null,
+    "set": "frc",
+    "set_name": "Reality Fracture Commander",
+    "collector_number": "56",
+    "lang": "en",
+    "rarity": "uncommon",
+    "types": [
+      "artifact"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/0862060d-3198-4eeb-af8c-efeb27f42a99.jpg"
+    ]
+  },
+  {
+    "id": "4bf51113-84e9-4f52-91ca-d6cbc89ac792",
+    "name": "Tainted Isle",
+    "printed_name": "Ilha Contaminada",
+    "set": "tor",
+    "set_name": "Torment",
+    "collector_number": "141",
+    "lang": "pt",
+    "rarity": "uncommon",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/4bf51113-84e9-4f52-91ca-d6cbc89ac792.jpg"
+    ]
+  },
+  {
+    "id": "54a9a943-0831-49ae-bbfb-3e6a9f57160e",
+    "name": "Brainstorm",
+    "printed_name": null,
+    "set": "plst",
+    "set_name": "The List",
+    "collector_number": "A25-46",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "instant"
+    ],
+    "colors": [
+      "U"
+    ],
+    "foil": false,
+    "qty": 1,
+    "images": [
+      "img/cards/54a9a943-0831-49ae-bbfb-3e6a9f57160e.jpg"
+    ]
+  },
+  {
+    "id": "f080e0af-cd86-488b-968e-e69b0fa0fe93",
+    "name": "Swamp",
+    "printed_name": null,
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "collector_number": "390",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": true,
+    "qty": 3,
+    "images": [
+      "img/cards/f080e0af-cd86-488b-968e-e69b0fa0fe93.jpg"
+    ]
+  },
+  {
+    "id": "e8418418-10bb-48e1-83ed-0081390384b4",
+    "name": "Swamp",
+    "printed_name": null,
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "collector_number": "388",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": true,
+    "qty": 2,
+    "images": [
+      "img/cards/e8418418-10bb-48e1-83ed-0081390384b4.jpg"
+    ]
+  },
+  {
+    "id": "140ba675-3922-48cf-b6ec-8639267dcab8",
+    "name": "Swamp",
+    "printed_name": null,
+    "set": "fra",
+    "set_name": "Reality Fracture",
+    "collector_number": "389",
+    "lang": "en",
+    "rarity": "common",
+    "types": [
+      "land"
+    ],
+    "colors": [],
+    "foil": true,
+    "qty": 2,
+    "images": [
+      "img/cards/140ba675-3922-48cf-b6ec-8639267dcab8.jpg"
     ]
   }
 ]
